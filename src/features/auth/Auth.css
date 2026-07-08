@@ -1,0 +1,271 @@
+/* /* ==========================================================================
+   1. FLUID ANIMATED GRAPHIC SHIELD BACKPLATE (The Moving Gradient)
+   ========================================================================== */
+.auth-view-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  box-sizing: border-box;
+  
+  /* 4-Color Luxury Blended Mesh Pattern using your exact hex tokens */
+  /* 4-Color Luxury Blended Mesh Pattern - Enhanced Visibility Edition */
+  background: linear-gradient(
+    135deg,
+    #FFF1D4 0%,    /* Rich Cream Beige - Slightly deepened warmth */
+    #F3E1C1 33%,   /* Deep Satin Ivory - More visible contrast */
+    #F1D5A7 66%,   /* Radiant Champagne Gold - Enriched luxury metallic tone */
+    #E2A6BA 100%   /* Deep Caramel Taupe - Strongly visible anchor tone */
+  );
+  background-size: 400% 400%;
+  animation: fluidGradient 10s ease infinite; /* Sped up from 16s to 12s so you can see the fluid waves move faster! */
+
+}
+
+/* Fluid Moving Gradient Keyframes Translation Loop */
+@keyframes fluidGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ==========================================================================
+   2. ISOMETRIC STACK CONTROLLER & HOVER TRANSITIONS
+   ========================================================================== */
+.angled-isometric-stack {
+  position: relative;
+  max-width: 440px;
+  width: 100%;
+}
+
+.framework-card {
+  border-radius: 12px;
+  box-sizing: border-box;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   3. UNDERLAY CARD: PRIVACY & TRUST (Warm Taupe Deep Card Face)
+   ========================================================================== */
+.privacy-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #D2B48C; /* Warm Taupe */
+  border: 1px solid rgba(75, 46, 46, 0.15);
+  padding: 40px 36px 140px 36px;
+  z-index: 1;
+  
+  /* Isometric Base Rotation Angle Offset */
+  transform: rotate(-3deg) translate(-14px, -28px);
+  box-shadow: 0 10px 30px rgba(75, 46, 46, 0.03);
+}
+
+.card-decor-line {
+  height: 2px;
+  width: 36px;
+  background-color: #4B2E2E; /* Espresso Brown */
+  margin-bottom: 20px;
+}
+
+.privacy-card h3 {
+  color: #4B2E2E;
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  letter-spacing: 0.5px;
+}
+
+.privacy-text-snippet {
+  color: #4B2E2E;
+  opacity: 0.8;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 24px 0;
+  font-weight: 300;
+}
+
+.legal-links-row {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #4B2E2E;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.6;
+}
+
+/* ==========================================================================
+   4. FOREGROUND CARD: PRIMARY INTERACTION MATRIX (Soft Ivory Face)
+   ========================================================================== */
+.foreground-interactive-card {
+  position: relative;
+  background-color: #FAF3E0; /* Soft Ivory card overlay container background */
+  border: 1px solid rgba(210, 180, 140, 0.5);
+  padding: 56px 44px;
+  z-index: 2; /* Positions interactive elements explicitly above privacy layers */
+  box-shadow: 0 30px 70px rgba(75, 46, 46, 0.06); /* Clean soft ambient espresso weight shadow shadow */
+}
+
+.auth-header-block {
+  margin-bottom: 40px;
+}
+
+.auth-header-block h2 {
+  color: #4B2E2E;
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: 400;
+  margin: 0 0 8px 0;
+  letter-spacing: 0.5px;
+}
+
+.auth-header-block p {
+  color: #4B2E2E;
+  opacity: 0.55;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* ==========================================================================
+   5. INPUT INTERFACES & FORM TRACKING GRIDS
+   ========================================================================== */
+.auth-action-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #4B2E2E;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  opacity: 0.65;
+}
+
+.input-group input {
+  width: 100%;
+  background-color: #FFF5E1; /* Cream Beige input field canvas background */
+  border: 1px solid rgba(210, 180, 140, 0.7);
+  color: #4B2E2E;
+  padding: 14px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.input-group input::placeholder {
+  color: #4B2E2E;
+  opacity: 0.35;
+}
+
+.input-group input:focus {
+  border-color: #4B2E2E;
+  background-color: #FAF3E0; /* Switches fields cleanly to Soft Ivory upon selection */
+}
+
+/* Error Banner Redesign */
+.auth-error-alert {
+  background-color: #FFF5E1;
+  border-left: 3px solid #4B2E2E;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #4B2E2E;
+  line-height: 1.4;
+  margin-bottom: 28px;
+  border-radius: 0 6px 6px 0;
+}
+
+/* ==========================================================================
+   6. ATOMIC COMPONENT WRAPPER OVERRIDES
+   ========================================================================== */
+.auth-submit-row {
+  margin-top: 12px;
+}
+
+/* This forces your button component to reflect luxury style parameters beautifully */
+.auth-submit-row button,
+.auth-submit-row .btn-primary {
+  width: 100%;
+  background-color: #4B2E2E; /* Rich dark Espresso contrast face */
+  color: #F7E7CE !important; /* Champagne Gold lettering tracking */
+  border: 1px solid #4B2E2E;
+  padding: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(75, 46, 46, 0.1);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.auth-submit-row button:hover:not(:disabled) {
+  background-color: transparent;
+  color: #4B2E2E !important;
+  border-color: #4B2E2E;
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   7. INTERACTIVE LINK ROUTER NAV FOOTERS
+   ========================================================================== */
+.auth-navigation-footer {
+  text-align: center;
+  margin-top: 36px;
+  font-size: 13px;
+  color: #4B2E2E;
+  opacity: 0.7;
+}
+
+.auth-navigation-footer a {
+  color: #4B2E2E;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(75, 46, 46, 0.4);
+  padding-bottom: 1px;
+  margin-left: 4px;
+}
+
+.auth-navigation-footer a:hover {
+  border-bottom-color: #4B2E2E;
+}
+
+/* ==========================================================================
+   8. MEDIA DESKTOP MICRO-INTERACTIVE TRANSFORMS
+   ========================================================================== */
+@media (min-width: 769px) {
+  /* Gently slides elements apart sequentially when user mouse hovers over the card deck */
+  .angled-isometric-stack:hover .privacy-card {
+    transform: rotate(-1deg) translate(-6px, -14px);
+  }
+  
+  .angled-isometric-stack:hover .foreground-interactive-card {
+    transform: translateY(-4px);
+    box-shadow: 0 35px 80px rgba(75, 46, 46, 0.1);
+  }
+}

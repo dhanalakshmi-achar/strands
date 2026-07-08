@@ -1,0 +1,475 @@
+.luxury-diary-desktop-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.diary-desktop-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.diary-editorial-header {
+  margin-bottom: 2rem;
+}
+
+.diary-micro-week {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--espresso-brown);
+  opacity: 0.4;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.diary-editorial-header h2 {
+  font-size: 2.6rem;
+  color: var(--espresso-brown);
+  margin-bottom: 0.4rem;
+}
+
+.diary-editorial-header p {
+  font-size: 1rem;
+  color: var(--espresso-brown);
+  opacity: 0.6;
+}
+
+/* Horizontal Calendar Dock Tracker Sizing */
+.diary-calendar-ribbon {
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  border-radius: 24px;
+  padding: 1.25rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 4px 20px rgba(60, 34, 34, 0.01);
+}
+
+.calendar-day-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.day-name-micro {
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.4;
+  color: var(--espresso-brown);
+}
+
+.day-status-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--espresso-brown);
+}
+
+.calendar-day-item.checked .day-status-circle {
+  background-color: var(--champagne-gold);
+}
+
+.calendar-day-item.active .day-status-circle {
+  background-color: var(--espresso-brown);
+  color: var(--cream-beige);
+  box-shadow: 0 6px 15px rgba(60, 34, 34, 0.2);
+}
+
+.calendar-day-item.idle {
+  opacity: 0.35;
+}
+
+/* --- 🌟 Idea #8: SPOTLIGHT CORE DOCK CARD VIEW MECHANICS --- */
+.luxury-diary-form-card {
+  background-color: var(--soft-ivory);
+  border: 1px solid var(--warm-taupe);
+  border-radius: 32px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(60, 34, 34, 0.04);
+}
+
+.diary-spotlight-layer {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.diary-form-content-inner {
+  position: relative;
+  z-index: 2;
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-micro-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--espresso-brown);
+  opacity: 0.4;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+/* --- CUTE COMPANION PET BANNER STYLING --- */
+.cute-pet-status-banner {
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  border-radius: 20px;
+  padding: 1.15rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 6px 20px rgba(60, 34, 34, 0.02);
+}
+
+.pet-graphic-avatar {
+  font-size: 2.2rem;
+}
+
+.pet-bubble-text strong {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--espresso-brown);
+  display: block;
+}
+
+.pet-bubble-text p {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  margin-top: 0.15rem;
+  line-height: 1.4;
+}
+
+.animate-bounce-subtle {
+  animation: subtlePetBounce 4s ease-in-out infinite;
+}
+
+@keyframes subtlePetBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.form-prompt-title {
+  font-size: 1.5rem;
+  color: var(--espresso-brown);
+  margin-bottom: 1.25rem;
+}
+
+/* --- ✨ Idea #3: CHAMPAGNE AURA HOVER GLOWS SYSTEMS --- */
+.aura-glow-hover {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), 
+              border-color 0.3s ease, 
+              box-shadow 0.3s ease, 
+              background-color 0.3s ease;
+}
+
+.aura-glow-hover:hover {
+  transform: translateY(-3px);
+  border-color: var(--espresso-brown);
+  /* Champagne-toned delicate halo aura box shadows */
+  box-shadow: 0 0 30px 4px rgba(247, 231, 206, 0.9);
+  background-color: #FFFFFF;
+}
+
+/* Sentiment Options Layout Grid row items formatting */
+.sentiment-button-selection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.sentiment-luxury-pill {
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  border-radius: 20px;
+  padding: 1.25rem 0.5rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: inherit;
+}
+
+.sentiment-pill-icon {
+  font-size: 1.35rem;
+}
+
+.sentiment-pill-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--espresso-brown);
+  opacity: 0.6;
+}
+
+.sentiment-luxury-pill.is-active-fill {
+  background-color: var(--espresso-brown);
+  border-color: var(--espresso-brown);
+  box-shadow: 0 10px 25px rgba(60, 34, 34, 0.12);
+}
+
+.sentiment-luxury-pill.is-active-fill .sentiment-pill-label {
+  color: var(--cream-beige);
+  opacity: 1;
+}
+
+/* Sub-Parameter Treatment section block styles formats */
+.treatment-elixir-section-block, .water-tracker-section-block {
+  margin-bottom: 2rem;
+  border-top: 1px solid rgba(60, 34, 34, 0.05);
+  padding-top: 1.5rem;
+}
+
+.sub-parameter-heading {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--espresso-brown);
+  opacity: 0.4;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.elixir-buttons-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.elixir-tag-btn {
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  color: var(--espresso-brown);
+  padding: 0.9rem;
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.elixir-tag-btn.elixir-active {
+  background-color: var(--espresso-brown);
+  color: var(--cream-beige);
+  border-color: var(--espresso-brown);
+}
+
+/* Cute Strand Hydration Grid Drops Row nodes */
+.water-header-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.water-count-numerical-preview {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--espresso-brown);
+  opacity: 0.5;
+}
+
+.water-cups-row-bar {
+  display: flex;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  padding: 1.15rem;
+  border-radius: 16px;
+}
+
+.water-drop-button-node {
+  background: transparent;
+  border: none;
+  color: var(--warm-taupe);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.water-drop-button-node:hover {
+  transform: scale(1.3) translateY(-2px);
+  color: var(--espresso-brown);
+}
+
+.water-drop-button-node.filled-water {
+  color: #5AA9E6; /* Vivid sky blue hydration glow value */
+  filter: drop-shadow(0 0 4px rgba(90, 169, 230, 0.4));
+}
+
+/* Textarea entry components container fields */
+.textarea-luxury-wrapper {
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  border-radius: 18px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.diary-premium-textarea {
+  width: 100%;
+  height: 90px;
+  border: none;
+  background: transparent;
+  resize: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--espresso-brown);
+  outline: none;
+}
+
+.photo-upload-dashed-trigger {
+  width: 100%;
+  background: transparent;
+  border: 1.5px dashed var(--warm-taupe);
+  padding: 1.15rem;
+  border-radius: 50px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--espresso-brown);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+/* Save Insights Action Button presentation layers formatting */
+.diary-save-insights-action-btn {
+  width: 100%;
+  padding: 1.25rem;
+  background-color: var(--espresso-brown);
+  color: var(--cream-beige);
+  border: none;
+  border-radius: 50px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.diary-save-insights-action-btn:hover {
+  background-color: var(--warm-taupe);
+  color: var(--espresso-brown);
+}
+
+.complete-btn-glow:hover {
+  box-shadow: 0 0 30px 4px rgba(247, 231, 206, 0.95);
+}
+
+/* --- RIGHT PANEL SIDEBOARD: HISTORICAL TIMELINE VIEW CODES --- */
+.timeline-section-heading-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--espresso-brown);
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(60, 34, 34, 0.05);
+  padding-bottom: 0.85rem;
+}
+
+.timeline-section-heading-row h3 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pulse-icon-asset {
+  opacity: 0.6;
+}
+
+.historical-logs-vertical-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.historical-log-node-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--warm-taupe);
+  border-radius: 24px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+}
+
+.log-avatar-emblem-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--soft-ivory);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.log-node-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.log-node-day-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--warm-taupe);
+}
+
+.log-node-treatment-pill {
+  background-color: var(--champagne-gold);
+  color: var(--espresso-brown);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.log-node-main-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--espresso-brown);
+  margin-top: 0.25rem;
+}
+
+.log-camera-attached-indicator-dot {
+  color: var(--espresso-brown);
+  opacity: 0.3;
+  position: absolute;
+  right: 1.5rem;
+}
+
+@media (max-width: 1120px) {
+  .luxury-diary-desktop-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}

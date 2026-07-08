@@ -1,0 +1,58 @@
+.routine-surface {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.routine-header-block h2 {
+  font-size: 2.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.diurnal-routine-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.routine-phase-card {
+  background-color: var(--soft-ivory);
+  border: 1px solid rgba(75, 46, 46, 0.08);
+  border-radius: 24px;
+  padding: 2.5rem;
+}
+
+.phase-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--cream-beige);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.phase-title h3 {
+  font-size: 1.4rem;
+}
+
+.step-listing {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.step-listing strong {
+  display: block;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--warm-taupe);
+  margin-bottom: 0.4rem;
+}
+
+.step-listing p {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.85;
+}

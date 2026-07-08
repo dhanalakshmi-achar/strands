@@ -1,0 +1,249 @@
+/* ==========================================================================
+   1. GLOBAL CONTAINER & SHELL DESIGN
+   ========================================================================== */
+.global-navbar {
+  background-color: rgba(255, 245, 225, 0.85); /* Cream Beige with glass transparency */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(75, 46, 46, 0.08); /* Espresso tint border */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1rem 4rem; /* Adjusted down slightly from 1.25rem to balance larger logo */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ==========================================================================
+   2. UNIFIED AESTHETIC LOGO CLUSTER (Enlarged & Spaced)
+   ========================================================================== */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center; /* Enforces strict vertical cross-axis centering */
+  gap: 6px;           /* Premium spacing buffer between image and typography */
+}
+
+/* Luxury Enlarged Logo Sizing Rule */
+.navbar-logo-img {
+  height: 88px;        /* Enlarged visual branding anchor */
+  width: auto;         /* Maintains organic aspect ratio limits */
+  display: block;
+  object-fit: contain;
+  transition: opacity 0.2s ease;
+}
+
+.logo-link:hover .navbar-logo-img {
+  opacity: 0.85;
+}
+
+/* Editorial Grade High-End Typography */
+.logo-text {
+  color: #4B2E2E;      /* Elegant Espresso Brown text contrast match */
+  font-family: 'Didot', 'Playfair Display', 'Georgia', serif;
+  font-size: 24px;     /* Scales up proportionally with your logo */
+  font-weight: 300;    /* Haute couture thin/light baseline design stroke */
+  letter-spacing: 8px; /* Dramatic luxury brand kerning */
+  line-height: 1;      /* Cleans up any container line-height bleed */
+}
+
+/* ==========================================================================
+   3. MIDDLE SECTION: CORE NAVIGATION LINK ARRAYS
+   ========================================================================== */
+.navbar-navigation {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #4B2E2E;      /* Espresso Brown */
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  position: relative;
+  transition: opacity 0.3s ease;
+  opacity: 0.8;
+}
+
+.nav-item:hover, .nav-item.active {
+  opacity: 1;
+}
+
+/* Animated accent underline tracking */
+.nav-item::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: #D2B48C; /* Warm Taupe */
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-item:hover::after, .nav-item.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-icon {
+  color: #D2B48C;      /* Warm Taupe */
+}
+
+/* ==========================================================================
+   4. RIGHT SECTION: AUTHENTICATION ACTIONS & BUTTONS
+   ========================================================================== */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-auth-cta {
+  text-decoration: none;
+  background-color: #4B2E2E; /* Espresso Brown */
+  color: #FFF5E1;            /* Cream Beige */
+  padding: 0.65rem 1.75rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #4B2E2E;
+}
+
+.navbar-auth-cta:hover {
+  background-color: #FAF3E0; /* Soft Ivory */
+  color: #4B2E2E;            /* Espresso Brown */
+  border-color: #F7E7CE;     /* Champagne Gold */
+  box-shadow: 0 0 15px rgba(247, 231, 206, 0.7);
+  transform: translateY(-1px);
+}
+
+.profile-action-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  background-color: #FAF3E0; /* Soft Ivory */
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 1px solid rgba(75, 46, 46, 0.1);
+  color: #4B2E2E;            /* Espresso Brown */
+  font-size: 0.85rem;
+}
+
+.user-email-display {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-logout-btn {
+  background: none;
+  border: none;
+  color: #4B2E2E;            /* Espresso Brown */
+  cursor: pointer;
+  padding: 0.5rem;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.nav-logout-btn:hover {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE MEDIA BREAKPOINTS (Desktop vs Mobile)
+   ========================================================================== */
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+.mobile-only-actions {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navbar-inner {
+    padding: 1rem 1.5rem;
+  }
+
+  .desktop-only {
+    display: none; /* Hides standard desktop actions right block */
+  }
+
+  .mobile-menu-toggle {
+    display: block; /* Reveals your 3-dash hamburger icon */
+    z-index: 100;
+    color: #4B2E2E;
+  }
+
+  .navbar-navigation {
+    display: none; /* Closed drawer position default state layout */
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #FAF3E0; /* Soft Ivory background match */
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(75, 46, 46, 0.06);
+    border-bottom: 1px solid rgba(210, 180, 140, 0.4);
+    gap: 1.5rem;
+  }
+
+  /* Triggers layout when mobile hamburger state opens up */
+  .navbar-navigation.mobile-open {
+    display: flex;
+  }
+
+  .nav-item {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .mobile-only-actions {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    border-top: 1px solid rgba(75, 46, 46, 0.1);
+    padding-top: 20px;
+  }
+}

@@ -1,0 +1,273 @@
+/* ==========================================================================
+   1. GLOBAL CONTAINER BOX LAYOUT
+   ========================================================================== */
+.hub-container {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  max-width: 1250px; 
+  margin: 15px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Header Component */
+.hub-header {
+  background-color: #4B2E2E; /* Espresso Brown */
+  padding: 16px 24px;
+  text-align: center;
+  border-bottom: 4px solid #F7E7CE; /* Champagne Gold */
+}
+
+.hub-title {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #FFF5E1; 
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+/* Main Dashboard Column Layout */
+.workspace-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  padding: 20px;       
+  gap: 30px; /* Reduced from 150px to prevent viewport layout overflows */
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   2. LEFT SIDE VISUALIZER PANEL
+   ========================================================================== */
+.visualizer-panel {
+  flex: 44;            
+  background: linear-gradient(180deg, #FAF3E0 0%, #EAD9C2 100%);
+  border: 1px solid #D2B48C;
+  border-radius: 16px; 
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  box-sizing: border-box;
+  gap: 16px;
+}
+
+.simulation-meta-title {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #4B2E2E;
+  letter-spacing: 1.5px;
+  opacity: 0.85;
+}
+
+/* Dark Blueprint Wireframe Stage Viewport */
+.canvas-container-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #1f1111 0%, #0d0505 100%);
+  border: 2px solid #4B2E2E;
+  border-radius: 12px;
+  padding: 12px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 4px 25px rgba(0, 0, 0, 0.75);
+  position: relative;
+}
+
+.vector-hair-canvas {
+  cursor: crosshair;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.canvas-footer-hint {
+  font-size: 0.75rem;
+  color: #FAF3E0;
+  opacity: 0.65;
+  text-align: center;
+  margin-top: 10px;
+  letter-spacing: 0.3px;
+  border-top: 1px dashed rgba(250, 243, 224, 0.12);
+  padding-top: 8px;
+  width: 90%;
+}
+
+/* Microscope Metadata Detail Display Card */
+.info-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #D2B48C;
+  box-shadow: 0 4px 15px rgba(75, 46, 46, 0.04);
+}
+
+.panel-title {
+  margin: 0 0 6px 0;
+  font-size: 1.15rem;
+  color: #4B2E2E;
+  font-weight: 700;
+}
+
+.panel-text {
+  margin: 0 0 10px 0;
+  font-size: 0.9rem;
+  color: #555555;
+  line-height: 1.45;
+}
+
+.layer-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #4B2E2E;
+  background-color: #F7E7CE;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ==========================================================================
+   3. RIGHT SIDE COLUMN: PREMIUM EDITORIAL CHAT
+   ========================================================================== */
+.chat-panel {
+  flex: 56;            
+  display: flex;
+  flex-direction: column;
+  background-color: #FAF3E0; /* Soft Ivory card surface */
+  border: 1px solid #D2B48C; /* Warm Taupe frame outline */
+  border-radius: 16px; 
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(75, 46, 46, 0.05);
+}
+
+.chat-window {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.message-bubble {
+  max-width: 75%;
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  word-break: break-word;
+  line-height: 1.5;
+  font-family: inherit;
+}
+
+.user-bubble {
+  align-self: flex-end;
+  background-color: #4B2E2E; /* Rich Espresso Brown focal point */
+  color: #FFF5E1; /* High contrast Cream Beige text */
+  border-radius: 14px 14px 0px 14px;
+  box-shadow: 0 4px 12px rgba(75, 46, 46, 0.15);
+}
+
+.assistant-bubble {
+  align-self: flex-start;
+  background-color: #FFF5E1; /* Cream Beige contrast background */
+  color: #4B2E2E; 
+  border: 1px solid rgba(210, 180, 140, 0.3);
+  border-radius: 14px 14px 14px 0px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.chat-loading {
+  align-self: flex-start;
+  color: #D2B48C; /* Warm Taupe loading notice */
+  font-style: italic;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 4px;
+}
+
+/* ==========================================================================
+   4. LUXURY INPUT ACTION ARTERY
+   ========================================================================== */
+.input-area {
+  display: flex;
+  padding: 20px 24px;
+  border-top: 1px solid rgba(210, 180, 140, 0.4); /* Elegant dividing seam line */
+  background-color: #FAF3E0;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Matches your exact className="chat-input-field" configuration */
+.chat-input-field {
+  flex: 1;
+  padding: 14px 20px;
+  border-radius: 10px;
+  border: 1.5px solid #D2B48C; /* Warm Taupe border frame */
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #FFF5E1; /* Distinct interior Cream Beige tone */
+  color: #4B2E2E;
+  transition: all 0.25s ease;
+}
+
+.chat-input-field:focus {
+  border-color: #4B2E2E;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(247, 231, 206, 0.7); /* Champagne Gold outer glow halo ring */
+}
+
+.chat-input-field::placeholder {
+  color: #D2B48C;
+  opacity: 0.7;
+}
+
+/* Matches your exact className="chat-submit-btn" configuration */
+.chat-submit-btn {
+  padding: 14px 28px;
+  background-color: #4B2E2E; /* Bold Espresso action toggle node */
+  color: #FFF5E1;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+}
+
+.chat-submit-btn:hover:not(:disabled) {
+  background-color: #D2B48C; /* Shifts to Warm Taupe on approach */
+  color: #4B2E2E;
+  box-shadow: 0 4px 15px rgba(210, 180, 140, 0.4);
+}
+
+.chat-submit-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  background-color: #D2B48C;
+  color: #4B2E2E;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE COMPONENT LAYOUT ADAPTATIONS
+   ========================================================================== */
+@media (max-width: 991px) {
+  .hub-container {
+    height: auto;
+    min-height: 100vh;
+    border-radius: 0;
+    margin: 0;
+  }
+  
+  .workspace-layout {
+    flex-direction: column;
+    gap: 24px;
+    overflow: visible;
+  }
+
+  .visualizer-panel, .chat-panel {
+    flex: 100;
+    width: 100%;
+    min-height: 400px;
+  }
+}

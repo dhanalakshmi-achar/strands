@@ -1,0 +1,263 @@
+.scan-workspace {
+  padding: 1rem 0;
+}
+
+.scan-layout-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.viewfinder-module {
+  background-color: var(--soft-ivory);
+  border: 1px solid rgba(75, 46, 46, 0.1);
+  border-radius: 28px;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.camera-lens-emulation {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background-color: var(--cream-beige);
+  border: 4px solid var(--soft-ivory);
+  box-shadow: inset 0 10px 20px rgba(0,0,0,0.05), 0 0 0 1px var(--warm-taupe);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Biometric scanning effect overlay animation */
+.laser-scanner-line {
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(to right, transparent, var(--warm-taupe), transparent);
+  box-shadow: 0 0 12px var(--warm-taupe);
+  animation: laserScanMove 1.5s infinite ease-in-out;
+}
+
+@keyframes laserScanMove {
+  0% { top: 0%; }
+  50% { top: 100%; }
+  100% { top: 0%; }
+}
+
+.scan-status-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--espresso-brown);
+  opacity: 0.4;
+}
+
+.scan-status-icon.complete {
+  color: var(--espresso-brown);
+  opacity: 1;
+}
+
+.scan-trigger-action {
+  background-color: var(--espresso-brown);
+  color: var(--cream-beige);
+  border: none;
+  font-family: inherit;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.scan-trigger-action:hover:not(:disabled) {
+  background-color: var(--warm-taupe);
+  color: var(--espresso-brown);
+  box-shadow: 0 8px 20px rgba(210, 180, 140, 0.4);
+}
+
+/* Idea #3: Universal Hover Outer Glow Configuration */
+.scan-metrics-card {
+  background-color: var(--soft-ivory);
+  border: 1px solid rgba(75, 46, 46, 0.1);
+  padding: 2.5rem;
+  border-radius: 24px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scan-metrics-card.glow-on-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 35px 5px rgba(247, 231, 206, 0.8);
+  border-color: var(--champagne-gold);
+}
+
+.scan-metrics-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--cream-beige);
+  font-size: 0.95rem;
+}
+/* Layout Alignment Structure overrides */
+.scan-workspace {
+  padding: 20px;
+  background-color: #FFF5E1; /* Cream Beige token */
+  min-height: 80vh;
+}
+
+.scan-layout-grid {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.viewfinder-module {
+  flex: 55;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 🚀 RIGHT PANEL: Diagnostic prescription list cart wrapper */
+.scan-cart-overlay-panel {
+  flex: 45;
+  background-color: #ffffff;
+  border: 1px solid #D2B48C; /* Warm Taupe token */
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(75, 46, 46, 0.04);
+  box-sizing: border-box;
+}
+
+.cart-panel-header {
+  border-bottom: 2px solid #4B2E2E; /* Espresso Brown token */
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.cart-panel-header h3 {
+  margin: 0;
+  color: #4B2E2E;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.cart-items-scroller-stack {
+  min-height: 220px;
+  max-height: 350px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.cart-checkout-item-node {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FAF3E0; /* Soft Ivory token */
+  border: 1px solid #D2B48C;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.cart-node-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-node-title {
+  font-weight: 700;
+  color: #4B2E2E;
+  font-size: 0.9rem;
+}
+
+.cart-node-sub {
+  font-size: 0.78rem;
+  color: #666666;
+  margin-top: 2px;
+}
+
+.cart-node-remove-btn {
+  background: none;
+  border: none;
+  color: #b03737;
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.15s ease;
+}
+
+.cart-node-remove-btn:hover {
+  background-color: rgba(176, 55, 55, 0.1);
+}
+
+.empty-cart-display-hint {
+  font-size: 0.85rem;
+  color: #888888;
+  font-style: italic;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.cart-panel-footer {
+  border-top: 1px dashed #D2B48C;
+  padding-top: 14px;
+}
+
+.cart-summary-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #4B2E2E;
+  font-weight: 600;
+}
+
+.checkout-action-btn {
+  width: 100%;
+  background-color: #4B2E2E;
+  color: #FFF5E1; /* Cream Beige token */
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.checkout-action-btn:hover:not(:disabled) {
+  background-color: #352020;
+}
+
+.checkout-action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.loading-spinner {
+  animation: spin 1.2s linear infinite;
+  color: #7c3aed; /* Matches your AI hub theme color */
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

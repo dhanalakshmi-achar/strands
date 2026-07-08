@@ -1,0 +1,39 @@
+.about-manifesto-surface {
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.editorial-wrapper {
+  max-width: 740px;
+  text-align: center;
+}
+
+.section-eyebrow {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  color: var(--warm-taupe);
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.editorial-wrapper h2 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin-bottom: 2.5rem;
+}
+
+.manifesto-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  text-align: left;
+}
+
+.manifesto-paragraphs p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  opacity: 0.85;
+}

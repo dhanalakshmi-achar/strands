@@ -1,0 +1,75 @@
+.desktop-app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--cream-beige);
+}
+
+/* Premium Top-Bar Mechanics */
+.strands-main-header {
+  background-color: var(--soft-ivory);
+  border-bottom: 1px solid var(--warm-taupe);
+  padding: 1.25rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  box-shadow: 0 4px 20px rgba(60, 34, 34, 0.02);
+}
+
+.logo-bracket-zone {
+  min-width: 150px;
+}
+
+.brand-logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--espresso-brown);
+}
+
+.desktop-navigation-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--espresso-brown);
+  opacity: 0.5;
+  padding: 0.5rem 0.75rem;
+  transition: all 0.25s ease;
+}
+
+.nav-tab:hover, .nav-tab.active {
+  opacity: 1;
+  color: var(--espresso-brown);
+}
+
+/* Wide Content Board */
+.fluid-page-workspace {
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 4rem;
+}
+
+@media (max-width: 768px) {
+  .strands-main-header {
+    padding: 1rem 1.5rem;
+  }
+  .fluid-page-workspace {
+    padding: 2rem 1.5rem;
+  }
+}
